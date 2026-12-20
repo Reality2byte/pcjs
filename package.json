@@ -33,7 +33,7 @@
   "homepage": "https://www.pcjs.org/",
   "dependencies": {
     "eslint": "^8.57.1",
-    "glob": "^7.2.3",
+    "glob": "^15.0.9",
     "google-closure-compiler": "^20260128.0.0",
     "gulp": "^5.0.1",
     "gulp-chmod": "^3.1.0",
